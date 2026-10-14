@@ -92,7 +92,7 @@ Resources:
   OidcStubLambdaFunction:
     Type: AWS::Serverless::WebFunction
     Properties:
-      CodeUri: ./src
+      CodeUri: dist/
       Runtime: nodejs24.x
       AutoDeploymentMode: LatestRevision
       Layers:
