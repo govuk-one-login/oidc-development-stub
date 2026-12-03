@@ -2,7 +2,7 @@
   {
     "client_id": "rpat",
     "redirect_uris": ["http://localhost:9001/callback"],
-    "require_signed_request_object": false,
+    "require_signed_request_object": true,
     "post_logout_redirect_uris": ["http://localhost:9001/"],
     "backchannel_logout_uri": "http://localhost:9001/backchannel-logout",
     "jwks_uri": "http://localhost:9001/.well-known/jwks.json",
