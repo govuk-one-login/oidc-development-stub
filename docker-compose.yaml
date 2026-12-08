@@ -1,5 +1,15 @@
 services:
-  floci:
+  oidc-stub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3002:3002"
+    env_file:
+      - .env
+    volumes:
+      - ./config.local.json:/app/config.local.json:ro
+  floci-oidc-stub:
     image: floci/floci:latest-compat@sha256:bb98b11f837bdacdda21ce6635a0773509e50aa471c35be9332a9efef502127c
     ports:
       - "4567:4566"
